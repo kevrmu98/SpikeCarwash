@@ -1,0 +1,480 @@
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lavado profesional de vehículos en San José. Lavacar Spike ofrece lavado, aspirado, encerado y cuidado premium para tu carro.">
+    <meta name="keywords" content="lavado de autos, car wash, lavacar, San José, Costa Rica">
+    <title>Lavacar Spike | Lavado Profesional de Autos en San José</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet"  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-[Open_Sans]">
+
+    <header class="sticky top-0 z-50 md:py-2 px-7 md:px-20 text-2xl bg-gray-100 dark:bg-blue-950">
+        <div class=" flex justify-between w-full items-center">
+            <div class="p-2">
+                <a href="index.html"><img src="logo.jpg" class="w-20 md:w-27 border-3 rounded-full border-sky-500 border-double shadow-xl/30"  alt="Carwash Logo"></a>
+            </div>
+            <!-- desktop NavBar -->
+            <nav class="hidden my-auto md:flex items-center dark:text-white">
+                <a href="" class="inline-block p-2 hover:underline decoration-sky-500 hover:text-black dark:hover:text-white">Inicio</a>
+                <a href="#services" class="inline-block p-2  hover:underline decoration-sky-500 hover:text-black dark:hover:text-white">Sobre Nosotros</a>
+                <a href="#contacto" class="inline-block p-2 hover:underline decoration-sky-500 hover:text-black dark:hover:text-white">Contactarnos</a>
+            </nav>
+            <button id="hamburger" class="md:hidden flex items-center dark:text-white">
+                <i class="fa fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+
+            <!-- mobile NavBar -->
+        <!-- Overlay -->
+        <div id="overlay"
+            class="fixed inset-0 bg-black/50 hidden md:hidden z-40">
+        </div>
+
+        <!-- Sidebar -->
+        <div id="mobile-menu"
+            class="fixed top-0 left-0 h-full w-64 bg-gray-800 text-white
+                    transform -translate-x-full transition-transform duration-300
+                    md:hidden z-50">
+
+            <div class="p-4 text-xl font-bold border-b border-gray-700">
+                Menu
+            </div>
+
+            <nav class="flex flex-col space-y-2 p-4">
+                <a href="index.html" class="hover:bg-gray-700 p-2 rounded">Inicio</a>
+                <a href="#services" class="hover:bg-gray-700 p-2 rounded">Sobre Nosotros</a>
+                <a href="#contacto" class="hover:bg-gray-700 p-2 rounded">Contactarnos</a>
+            </nav>
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- hero section  --> 
+         
+            <section class="hero relative py-25  xl:px-50 bg-fixed bg-center bg-cover flex items-center justify-center" style="background-image: url('images/herocar.jpg')">
+                <div class="sectionReveal opacity-0 -translate-x-20 transition-all duration-500 delay-150 p-6 rounded-xl w-2/3 bg-white dark:bg-blue-950 max-w-xs md:max-w-md md:min-w-md dark:text-white dark:bg-black flex flex-col m-auto md:ml-15 ">
+                    <h1 class="text-2xl md:text-3xl flex flex-col">Bienvenidos a <strong class="text-4xl md:text-6xl py-2 font-[Roboto] font-bold">Lavarcar Spike</strong></h1>
+                    <p class="text-xl md:text-2xl py-2"><i class="fa-solid fa-location-dot pr-2"></i>Perímetro 28, San José, Calderón Muñoz</p>
+                    <p class="text-xl md:text-2xl py-2"><i class="fa-solid fa-phone pr-2"></i>+506 2227-2850</p>
+                    <a href="https://wa.me/50671302276" target="_blank" rel="noopener noreferrer" class=" text-lg md:text-2xl w-2/3 py-4 mt-2 bg-blue-600 rounded-lg text-white text-center border-2 border-blue-600 hover:bg-white hover:text-black dark:hover:bg-black dark:hover:text-white">Contact us</a>
+                </div>
+            </section>
+
+        <!--ends hero section  -->
+
+        <!-- Benefits section  -->
+            <section class="bg-blue-600 dark:bg-blue-950 text-white text-center grid grid-cols-1 place-items-center p-20 gap-15 place-content-between md:grid-cols-2 xl:grid-cols-4 ">                        
+                        
+                <div class="sectionReveal flex flex-col gap-7  items-center  opacity-0 -translate-x-20 transition-all duration-1000 delay-300 ">
+                    <img src="images/services/car-wash-white.png" class="w-30" alt="Contactless car wash">
+                    <h2 class="font-bold font-[Roboto] text-2xl md:text-2xl" >Lavado Profesional</h2>
+                    <p class="text-lg md:text-xl font-light">Lorem ipsum dolor sit amet consectetur adipisicing</p>
+                </div>
+
+
+                <div class="sectionReveal flex flex-col gap-7  items-center opacity-0 -translate-x-20 transition-all duration-1000 delay-300">
+                    <img src="images/services/cleaning-white.png" class="w-30" alt="Safety materials">
+                    <h2 class="font-bold font-[Roboto] text-2xl md:text-2xl" >Materiales Seguros</h2>
+                    <p class="text-lg md:text-xl font-light">Lorem ipsum dolor sit amet consectetur adipisicing</p>
+                </div>
+
+                <div class="sectionReveal flex flex-col gap-7  items-center opacity-0 -translate-x-20 transition-all duration-1000 delay-300">
+                    <img src="images/services/modern-equipment-white.png" class="w-30" alt="Modern Equipment">
+                    <h2 class="font-bold font-[Roboto] text-2xl md:text-2xl" >Equipo Moderno</h2>
+                    <p class="text-lg md:text-xl font-light">Lorem ipsum dolor sit amet consectetur adipisicing</p>
+                </div>
+                <div class="sectionReveal flex flex-col gap-7  items-center opacity-0 -translate-x-20 transition-all duration-1000 delay-300">
+                    <img src="images/services/modern-equipment-white.png" class="w-30" alt="Modern Equipment">
+                    <h2 class="font-bold font-[Roboto] text-2xl md:text-2xl" >Lavado Profundo</h2>
+                    <p class="text-lg md:text-xl font-light">Lorem ipsum dolor sit amet consectetur adipisicing</p>
+                </div>
+            </section>
+
+                <!-- description of services -->
+            <section id="services" class=" p-20 bg-gray-200 grid grid-cols-1 xl:grid-cols-2 gap-10 overflow-hidden ">
+                <div class="m-auto">
+                    <div class=" sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300">
+                        <h3 class="text-4xl md:text-5xl font-bold font-[Roboto] pb-4">Professional washing and cleaning of your car</h3>
+                        <p class="text-lg md:text-1xl pb-5 font-light">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-500">
+                        <div class="flex flex-col gap-5 pb-5">
+                            <h4 class="text-2xl font-semibold font-[Roboto]">The Best Car Wash</h4>
+                            <ol class="text-md">
+                                <li><i class="fa-solid fa-check px-2"></i>  We offer multiple services at a great value</li>
+                                <li><i class="fa-solid fa-check px-2"></i>  Consectetur adipiscing elit</li>
+                                <li><i class="fa-solid fa-check px-2"></i>  Sed do eiusmod tempor incididunt</li>
+                                <li><i class="fa-solid fa-check px-2"></i>  Ut enim ad minim veniam</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="flex flex-col gap-5 pb-5">
+                            <h4 class="text-2xl font-semibold font-[Roboto]">What We Do Our Services</h4>
+                            <ol class="text-md">
+                                <li><i class="fa-solid fa-check px-2"></i>  We offer multiple services at a great value</li>
+                                <li><i class="fa-solid fa-check px-2"></i>  Consectetur adipiscing elit</li>
+                                <li><i class="fa-solid fa-check px-2"></i>  Sed do eiusmod tempor incididunt</li>
+                                <li><i class="fa-solid fa-check px-2"></i>  Ut enim ad minim veniam</li>
+                            </ol>
+                        </div>
+
+                    </div>
+                    <div class="w-full sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-500">
+                        <p class="text-4xl font-semibold font-[Roboto] py-4"> Call for book: <span class="text-blue-600">2227-2850</span></p>
+                    </div>
+                </div>
+
+                <div class="aspect-[4/3] xl:aspect-[1] sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-500">
+                    <img src="images/carwasher/carwasher1.jpg" class="w-full h-full object-cover object-[50%_20%] rounded-3xl" alt="Lavador de carros">
+                </div>
+            </section>
+            <!--end of description of services -->
+
+            <!-- process we follow -->
+            <section class="relative p-20 bg-fixed bg-center bg-cover text-center text-white" style="background-image: url('images/herocar.jpg')">
+                <div class="absolute inset-0 bg-gradient-to-b from-black/60 to-black/20"></div>
+
+                <div class="sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300">
+                    <h2 class="text-4xl md:text-5xl font-bold font-[Roboto] pb-4">Nuestro Proceso</h2>
+                    <p>Sabemos que tu tiempo es valioso</p>
+                </div>
+                <div class="text-center grid grid-cols-1 place-items-center p-10 gap-15 place-content-between md:grid-cols-2 xl:grid-cols-4 ">
+                    <div class="sectionReveal flex flex-col gap-7  items-center  opacity-0 -translate-x-20 transition-all duration-1000 delay-300 ">
+                        <div class="p-3 rounded-full text-white border-3 border-white-600">
+                            <img src="images/process/booking.png " class="w-25" alt="Contactless car wash">
+                        </div>
+                        <h2 class="font-bold font-[Roboto] text-2xl md:text-2xl" >Reserva o Visitanos</h2>
+                    </div>
+
+                    <div class="sectionReveal flex flex-col gap-7  items-center  opacity-0 -translate-x-20 transition-all duration-1000 delay-300 ">
+                        <div class="p-3 rounded-full text-white border-3 border-white-600">
+                            <img src="images/process/valuation.png" class="w-25" alt="Contactless car wash">
+                        </div>
+                        <h2 class="font-bold font-[Roboto] text-2xl md:text-2xl" >Revision & Evaluacion</h2>
+                    </div>
+
+                    <div class="sectionReveal flex flex-col gap-7  items-center  opacity-0 -translate-x-20 transition-all duration-1000 delay-300 ">
+                        <div class="p-3 rounded-full text-white border-3 border-white-600">
+                            <img src="images/process/car-wash-white.png" class="w-25" alt="Contactless car wash">
+                        </div>
+                        <h2 class="font-bold font-[Roboto] text-2xl md:text-2xl" >Lavado</h2>
+                    </div>
+
+                    <div class="sectionReveal flex flex-col gap-7  items-center  opacity-0 -translate-x-20 transition-all duration-1000 delay-300 ">
+                        <div class="p-3 rounded-full text-white border-3 border-white-600">
+                            <img src="images/process/completion.png" class="w-25" alt="Contactless car wash">
+                        </div>
+                        <h2 class="font-bold font-[Roboto] text-2xl md:text-2xl" >Entrega</h2>
+                    </div>
+                </div>
+            </section>
+            <!-- end of process we follow -->
+
+
+
+
+            <!-- Cost of services -->
+            <section class="p-20 bg-gray-200">
+                <h2 class="text-4xl md:text-5xl text-center font-[Roboto] pb-9 sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300 ">Nuestros costos y servicios</h2>
+                <section class="grid grid-cols-1 md:grid-cols-3 text-center gap-10">
+                    <section class="bg-white rounded-2xl overflow-hidden max-w-sm w-full mx-auto sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300  ">
+                    <img src="images/herocar.jpg" alt="" class="h-48 w-full object-cover">
+
+                    <div class="p-6 space-y-2">
+                        <h3 class="text-2xl md:text-3xl font-bold font-[Roboto]">Bronce</h3>
+
+                        <div class="space-y-1">
+                        <p class="text-base md:text-lg">Pequeño</p>
+                        <p class="text-2xl md:text-3xl font-bold text-blue-600">₡5.500</p>
+
+                        <p class="text-base md:text-lg">Mediano</p>
+                        <p class="text-2xl md:text-3xl font-bold text-blue-600">₡7.000</p>
+
+                        <p class="text-base md:text-lg">Grande</p>
+                        <p class="text-2xl md:text-3xl font-bold text-blue-600">₡9.000</p>
+                        </div>
+                    </div>
+
+                    <hr>
+
+                    <div class="p-4">
+                        <p class="text-sm md:text-base text-gray-600">
+                        Lavado, Aspirado, Vidrios, Aroma
+                        </p>
+                    </div>
+                    </section>
+                    <section class="bg-white rounded-2xl overflow-hidden max-w-sm w-full mx-auto sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300 ">
+                    <img src="images/herocar.jpg" alt="" class="h-48 w-full object-cover">
+
+                    <div class="p-6 space-y-2">
+                        <h3 class="text-2xl md:text-3xl font-bold font-[Roboto]">Gold</h3>
+
+                        <div class="space-y-1">
+                        <p class="text-base md:text-lg">Pequeño</p>
+                        <p class="text-2xl md:text-3xl font-bold text-blue-600">₡7.500</p>
+
+                        <p class="text-base md:text-lg">Mediano</p>
+                        <p class="text-2xl md:text-3xl font-bold text-blue-600">₡9.500</p>
+
+                        <p class="text-base md:text-lg">Grande</p>
+                        <p class="text-2xl md:text-3xl font-bold text-blue-600">₡12.000</p>
+                        </div>
+                    </div>
+
+                    <hr>
+
+                    <div class="p-4">
+                        <p class="text-sm md:text-base text-gray-600">
+                        Lavado, Aspirado, Vidrios, Aroma & Cera Meguiars
+                        </p>
+                    </div>
+                    </section>
+
+                    <section class="bg-white rounded-2xl overflow-hidden max-w-sm w-full mx-auto sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300 ">
+                    <img src="images/herocar.jpg" alt="" class="h-48 w-full object-cover">
+
+                    <div class="p-6 space-y-2">
+                        <h3 class="text-2xl md:text-3xl font-bold font-[Roboto]">Premium</h3>
+
+                        <div class="space-y-1">
+                        <p class="text-base md:text-lg">Pequeño</p>
+                        <p class="text-2xl md:text-3xl font-bold text-blue-600">₡13.500</p>
+
+                        <p class="text-base md:text-lg">Mediano</p>
+                        <p class="text-2xl md:text-3xl font-bold text-blue-600">₡15.000</p>
+
+                        <p class="text-base md:text-lg">Grande</p>
+                        <p class="text-2xl md:text-3xl font-bold text-blue-600">₡18.000</p>
+                        </div>
+                    </div>
+
+                    <hr>
+
+                    <div class="p-4">
+                        <p class="text-sm md:text-base text-gray-600">
+                        Lavado, Aspirado, Vidrios, Aroma, Cera Meguiars, Sellador de Pintura
+                        </p>
+                    </div>
+                    </section>
+
+                </section>
+
+            </section>
+
+
+
+            <!-- end of cost of services -->
+
+            <!-- portfolio -->
+            <section class="p-20 bg-gray-600">
+                <div class="text-center pb-9 text-white sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300">
+                    <h2 class="text-4xl md:text-5xl font-bold font-[Roboto] pb-4 ">Nuestro Portafolio</h2>
+                    <p>Lo lavamos, limpiamos & cuidamos como si fuera nuestro.</p>
+                </div>
+                  
+                
+                <div class="max-w-3xl  mx-auto sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300">
+                    <div class="swiper">
+                        
+                        <div class="swiper-wrapper">
+
+                        <div class="swiper-slide">
+                            <img src="images/carousel/carrolavado1.jpg"
+                                class="w-full rounded-lg" />
+                        </div>
+
+                        <div class="swiper-slide">
+                            <img src="images/carousel/carrolavado2.jpg"
+                                class="w-full rounded-lg" />
+                        </div>
+
+                        <div class="swiper-slide">
+                            <img src="images/carousel/carrolavado3.jpg"
+                                class="w-full rounded-lg" />
+                        </div>
+
+                        </div>
+
+                        <!-- Navigation -->
+                        <button class="swiper-button-prev"></button>
+                        <button class="swiper-button-next"></button>
+
+                        <!-- Pagination -->
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </section>
+            <!--end portfolio -->
+
+            <!-- testimonials section -->
+            <section class="p-20 bg-gray-200 grid grid-cols-1 md:grid-cols-2">
+                <section id="testimonials" class="grid grid-cols-1 gap-10" >
+                    <div class="sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300"">
+                        <p class="text-blue-600 text-4xl md:text-5xl">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </p>
+                        <p class="text-xl md:text-2xl">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        <p class="text-xl md:text-2xl font-bold py-2">Kevin R  </p>
+                    </div>
+                    <div class="sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300"">
+                        <p class="text-blue-600 text-4xl md:text-5xl">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </p>
+                        <p class="text-xl md:text-2xl">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        <p class="text-xl md:text-2xl font-bold py-2">Kevin R  </p>
+                    </div>
+                    <div class="sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300"">
+                        <p class="text-blue-600 text-4xl md:text-5xl">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </p>
+                        <p class="text-xl md:text-2xl">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        <p class="text-xl md:text-2xl font-bold py-2">Kevin R  </p>
+                    </div>
+                </section>
+                <section class="place-content-center">
+                    <div class="text-center py-9 text-black sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300">
+                        <h2 class="text-4xl md:text-5xl font-bold font-[Roboto] pb-8 ">Testimonios</h2>
+                        <img src="testimonials.jpg" class="w-full h-full max-h-80 object-cover object-[20%_30%] rounded-3xl" alt="Lavador de carros">
+                    </div>
+                </section>
+            </section>
+            <!-- end testimonials section -->
+
+
+            <!-- Contact section -->
+             <section id="contacto" class="pt-20 px-20  bg-gray-300">
+                <section class="grid grid-cols-1 md:grid-cols-2 sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300">
+                    <div class="text-center pb-9 text-black place-content-center ">
+                        <h2 class="text-4xl md:text-5xl font-bold font-[Roboto] pb-4 ">Contactenos</h2>
+                        <p >Estamos disponibles para ayudarle.</p>
+                    </div>
+                    <div class=" text-5xl grid grid-cols-4 gap-4 place-content-center m-auto social-links">
+                        <a href="https://wa.me/50671302271" target="_blank" rel="noopener noreferrer" > <i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com/ke98rm" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.tiktok.com/@" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </section>
+                <section class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-10 text-white py-10">
+                    <div class="bg-blue-600 p-5 rounded rounded-2xl  sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300">
+                        <h3 class="text-2xl md:text-3xl pb-2">Llamanos:</h3>
+                        <ul class="text-xl ">
+                            <li>+506 2227-2850</li>
+                        </ul>
+                    </div>
+                    <div class="bg-blue-600 p-5 rounded rounded-2xl  sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300">
+                        <h3 class="text-2xl md:text-3xl pb-2">Ubicacion:</h3>
+                        <ul class="text-xl ">
+                            <li>200 m Norte de la academia de policias. Barrio Cordoba, perimetro 28, San José</li>
+                        </ul>
+                    </div>
+                    <div class="bg-blue-600 p-5 rounded rounded-2xl  sectionReveal opacity-0 -translate-x-20 transition-all duration-1000 delay-300">
+                        <h3 class="text-2xl md:text-3xl pb-2">Horario:</h3>
+                        <ul class="text-xl md:text-2xl">
+                            <li>Lunes-Viernes: 9AM -7PM</li>
+                            <li>Sabado-Domingo: 9AM -5PM</li>
+                        </ul>
+                    </div>
+                </section>
+            </section>
+
+            <!-- end Contact section -->
+
+            <!--  mapa -->
+            <section>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5558.124716401471!2d-84.07129710865532!3d9.918322066170651!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fa0e37275da41a5%3A0x2978dadcbef498fc!2zUGVyw61tZXRybyAyOCwgU2FuIEpvc8OpLCBDYWxkZXLDs24gTXXDsW96!5e0!3m2!1ses-419!2scr!4v1770402763577!5m2!1ses-419!2scr" class="w-full h-80" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </section>
+            <!-- end mapa -->
+
+
+
+
+
+
+
+    </main>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+            // hamburguer sidebar
+        const hamburger = document.getElementById('hamburger');
+        const menu = document.getElementById('mobile-menu');
+        const overlay = document.getElementById('overlay');
+
+        function toggleMenu() {
+            menu.classList.toggle('-translate-x-full');
+            overlay.classList.toggle('hidden');
+        }
+
+        hamburger.addEventListener('click', toggleMenu);
+        overlay.addEventListener('click', toggleMenu);
+
+        // termina hamburger sidebar
+
+
+        // efecto de entrada 
+        const sectionReveal = document.querySelectorAll(".sectionReveal");
+
+        const observer = new IntersectionObserver(
+            entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                entry.target.classList.remove("opacity-0", "-translate-x-20");
+                entry.target.classList.add("opacity-100", "translate-x-0");
+                }
+            });
+            },
+            { threshold: 0.3 }
+        );
+
+        sectionReveal.forEach(sectionReveal => observer.observe(sectionReveal));
+        // termina efecto de entrada 
+
+        
+        
+        //Carousel de portafolio usando swiper.js
+
+
+        new Swiper('.swiper', {
+            loop: true,
+            spaceBetween: 16,
+
+            pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+            },
+
+            navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+            },
+
+            autoplay: {
+            delay: 3000,
+            disableOnInteraction: false,
+            },
+        });
+
+
+       //Termina Carousel de portafolio
+
+
+
+
+
+
+    </script>
+</body>
+</html>
